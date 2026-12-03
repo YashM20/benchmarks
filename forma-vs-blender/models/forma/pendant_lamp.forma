@@ -1,0 +1,5 @@
+# Pendant over the dining table: a 450 dome on a 900 drop, hanging from z = 0 (ceiling) down.
+shade = revolve([(0.0, -0.9), (0.225, -0.9), (0.22, -0.84), (0.15, -0.74), (0.04, -0.69), (0.0, -0.69)], segs=48) | shell(0.004, open_top=false) | mat("brass", color=(0.78, 0.62, 0.32), metallic=0.95, roughness=0.3)
+cord = cyl(0.003, 0.7, segs=8, z0=-0.7) | mat("blackMetal", color=(0.05, 0.05, 0.05))
+canopy = cyl(0.05, 0.02, segs=32, z0=-0.02) | mat("blackMetal", color=(0.05, 0.05, 0.05))
+pendant_lamp = shade | add(cord) | add(canopy)

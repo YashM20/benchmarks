@@ -1,0 +1,7 @@
+# Dining chair, seat 450 high, 450 x 500, back at +Y (front = -Y).
+seat = box(0.45, 0.46, 0.04, z0=0.41) | bevel(vertical, 0.03, segs=3) | mat("oak")
+legs = box(0.035, 0.035, 0.412, z0=0, at=[(-0.19,-0.2,0), (0.19,-0.2,0), (-0.19,0.2,0), (0.19,0.2,0)]) | mat("oak")
+posts = box(0.035, 0.035, 0.45, z0=0.44, at=[(-0.19,0.2,0), (0.19,0.2,0)]) | mat("oak")
+rail = box(0.415, 0.03, 0.12, z0=0.74, at=(0, 0.2, 0)) | mat("oak")
+pad = box(0.42, 0.42, 0.05, z0=0.445) | bevel(all, 0.015, segs=2) | mat("boucle")
+dining_chair = seat | add(legs) | add(posts) | add(rail) | add(pad)

@@ -1,0 +1,230 @@
+{
+ "round": 4,
+ "at": "2026-12-03T07:41:14.981Z",
+ "busyBefore": 0.08171238570241068,
+ "busyAfter": 0.05424177277989084,
+ "tools": {
+  "forma": {
+   "version": "0.4.2",
+   "emptyMs": 41.92660000000615,
+   "pieces": {
+    "bed_king": {
+     "coldWallMs": 126.00300000002608,
+     "coldCpuMs": 218,
+     "coldPeakMB": 46.76171875,
+     "warmMs": 6.7815499999999815,
+     "buildMs": 5.856750000000005,
+     "exportMs": 0.7180999999999926,
+     "tris": 398,
+     "glbKB": 44.37890625
+    },
+    "bedside_table": {
+     "coldWallMs": 129.62959999998566,
+     "coldCpuMs": 249,
+     "coldPeakMB": 47.95703125,
+     "warmMs": 7.625750000000011,
+     "buildMs": 6.543549999999982,
+     "exportMs": 0.7528000000000361,
+     "tris": 472,
+     "glbKB": 51.5234375
+    },
+    "desk": {
+     "coldWallMs": 120.91929999995045,
+     "coldCpuMs": 186,
+     "coldPeakMB": 45.3125,
+     "warmMs": 8.043300000000016,
+     "buildMs": 7.314449999999994,
+     "exportMs": 0.582349999999991,
+     "tris": 222,
+     "glbKB": 24.8046875
+    },
+    "dining_chair": {
+     "coldWallMs": 129.70140000001993,
+     "coldCpuMs": 249,
+     "coldPeakMB": 49.5625,
+     "warmMs": 7.4480000000000075,
+     "buildMs": 6.401600000000002,
+     "exportMs": 0.6625500000000102,
+     "tris": 342,
+     "glbKB": 37.46875
+    },
+    "dining_table": {
+     "coldWallMs": 114.8680999999633,
+     "coldCpuMs": 171,
+     "coldPeakMB": 45.58203125,
+     "warmMs": 5.612200000000001,
+     "buildMs": 4.838449999999995,
+     "exportMs": 0.614450000000005,
+     "tris": 216,
+     "glbKB": 23.8359375
+    },
+    "pendant_lamp": {
+     "coldWallMs": 182.2317000000039,
+     "coldCpuMs": 436,
+     "coldPeakMB": 54.22265625,
+     "warmMs": 20.081699999999984,
+     "buildMs": 18.477450000000005,
+     "exportMs": 1.151949999999971,
+     "tris": 1010,
+     "glbKB": 107.9375
+    },
+    "planter": {
+     "coldWallMs": 166.4250999999931,
+     "coldCpuMs": 359,
+     "coldPeakMB": 52.765625,
+     "warmMs": 20.383849999999995,
+     "buildMs": 16.28090000000003,
+     "exportMs": 2.7955499999999915,
+     "tris": 2238,
+     "glbKB": 237.4765625
+    },
+    "sofa_3seat": {
+     "coldWallMs": 167.11840000003576,
+     "coldCpuMs": 374,
+     "coldPeakMB": 53.4140625,
+     "warmMs": 16.899249999999995,
+     "buildMs": 15.596900000000034,
+     "exportMs": 0.8758500000000424,
+     "tris": 630,
+     "glbKB": 67.84765625
+    },
+    "tv_unit": {
+     "coldWallMs": 100.52799999999115,
+     "coldCpuMs": 140,
+     "coldPeakMB": 41.9453125,
+     "warmMs": 2.4116000000000213,
+     "buildMs": 1.6608000000000231,
+     "exportMs": 0.6423500000000217,
+     "tris": 84,
+     "glbKB": 9.91015625
+    },
+    "wardrobe_3door": {
+     "coldWallMs": 102.43349999998463,
+     "coldCpuMs": 171,
+     "coldPeakMB": 41.9296875,
+     "warmMs": 2.8557500000000005,
+     "buildMs": 2.1713499999999897,
+     "exportMs": 0.595799999999997,
+     "tris": 144,
+     "glbKB": 16.9140625
+    }
+   },
+   "coldLibraryMs": 1339.858099999954,
+   "warmLibraryMs": 98.14295000000001,
+   "sessionWallMs": 679.6407999999938,
+   "sessionCpuMs": 1187,
+   "sessionPeakMB": 60.88671875
+  },
+  "blender": {
+   "version": "5.3.0",
+   "emptyMs": 1343.9787999999826,
+   "pieces": {
+    "bed_king": {
+     "coldWallMs": 1769.056500000006,
+     "coldCpuMs": 1687.5,
+     "coldPeakMB": 172.01953125,
+     "warmMs": 125.87044999997943,
+     "buildMs": 108.06915000000572,
+     "exportMs": 17.11604999991323,
+     "tris": 874,
+     "glbKB": 47.97265625
+    },
+    "bedside_table": {
+     "coldWallMs": 1757.9509000000544,
+     "coldCpuMs": 1687.5,
+     "coldPeakMB": 171.78515625,
+     "warmMs": 123.28609999997298,
+     "buildMs": 110.57130000006055,
+     "exportMs": 12.681399999905807,
+     "tris": 316,
+     "glbKB": 15.6953125
+    },
+    "desk": {
+     "coldWallMs": 1690.9444999999832,
+     "coldCpuMs": 1671.875,
+     "coldPeakMB": 170.30078125,
+     "warmMs": 57.31299999990824,
+     "buildMs": 46.338300000002164,
+     "exportMs": 10.742100000015853,
+     "tris": 152,
+     "glbKB": 9.140625
+    },
+    "dining_chair": {
+     "coldWallMs": 1771.9677000000374,
+     "coldCpuMs": 1781.25,
+     "coldPeakMB": 172.33984375,
+     "warmMs": 145.01400000006015,
+     "buildMs": 133.58335000009447,
+     "exportMs": 11.051799999904688,
+     "tris": 352,
+     "glbKB": 15.84765625
+    },
+    "dining_table": {
+     "coldWallMs": 1730.564000000013,
+     "coldCpuMs": 1703.125,
+     "coldPeakMB": 170.21875,
+     "warmMs": 102.08879999993314,
+     "buildMs": 93.00709999990886,
+     "exportMs": 8.871300000009796,
+     "tris": 220,
+     "glbKB": 10.2734375
+    },
+    "pendant_lamp": {
+     "coldWallMs": 1882.9419000000344,
+     "coldCpuMs": 1937.5,
+     "coldPeakMB": 174.96875,
+     "warmMs": 271.01709999999457,
+     "buildMs": 257.1279500000401,
+     "exportMs": 12.408700000037243,
+     "tris": 1176,
+     "glbKB": 53.99609375
+    },
+    "planter": {
+     "coldWallMs": 1799.9511000000057,
+     "coldCpuMs": 1906.25,
+     "coldPeakMB": 179.578125,
+     "warmMs": 165.14804999997068,
+     "buildMs": 149.10885000006147,
+     "exportMs": 14.507649999927708,
+     "tris": 2160,
+     "glbKB": 110.87890625
+    },
+    "sofa_3seat": {
+     "coldWallMs": 2118.7031000000425,
+     "coldCpuMs": 2250,
+     "coldPeakMB": 176.01953125,
+     "warmMs": 442.8726999999526,
+     "buildMs": 428.95390000001044,
+     "exportMs": 12.617400000067391,
+     "tris": 1346,
+     "glbKB": 61.796875
+    },
+    "tv_unit": {
+     "coldWallMs": 1676.7059000000008,
+     "coldCpuMs": 1500,
+     "coldPeakMB": 169.71875,
+     "warmMs": 44.903900000008434,
+     "buildMs": 36.75415000009252,
+     "exportMs": 7.901749999973617,
+     "tris": 84,
+     "glbKB": 4.6328125
+    },
+    "wardrobe_3door": {
+     "coldWallMs": 1676.2105999999912,
+     "coldCpuMs": 1625,
+     "coldPeakMB": 170.09375,
+     "warmMs": 56.71089999987089,
+     "buildMs": 44.0441999999166,
+     "exportMs": 12.621099999932994,
+     "tris": 108,
+     "glbKB": 7.13671875
+    }
+   },
+   "coldLibraryMs": 17874.99620000017,
+   "warmLibraryMs": 1534.2249999996511,
+   "sessionWallMs": 9358.081000000006,
+   "sessionCpuMs": 15968.75,
+   "sessionPeakMB": 202.53515625
+  }
+ }
+}

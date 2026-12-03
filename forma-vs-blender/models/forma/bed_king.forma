@@ -1,0 +1,7 @@
+# King bed (1830 x 1980 mattress), upholstered headboard at +Y.
+base = box(1.93, 2.08, 0.3, z0=0.06) | bevel(vertical, 0.02, segs=2) | mat("oak")
+plinth = box(1.85, 2.0, 0.07, z0=0) | mat("plinth", color=(0.08, 0.08, 0.08), roughness=0.8)
+mattress = box(1.83, 1.98, 0.22, z0=0.355, at=(0, -0.03, 0)) | bevel(sharp, 0.04, segs=3) | mat("linen", color=(0.92, 0.9, 0.86), roughness=0.95)
+head = box(1.93, 0.1, 1.05, z0=0.06, at=(0, 1.05, 0)) | bevel(sharp, 0.03, segs=3) | mat("boucle")
+pillows = box(0.7, 0.42, 0.13, z0=0.57, at=[(-0.45, 0.7, 0), (0.45, 0.7, 0)]) | bevel(all, 0.05, segs=3) | mat("linen", color=(0.95, 0.94, 0.92), roughness=0.95)
+bed_king = plinth | add(base) | add(mattress) | add(head) | add(pillows)

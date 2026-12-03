@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Forma vs Blender</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 1000px; background: #F6F6F4; color: #09090B;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+  .page { padding: 40px 56px 32px; height: 100%; display: flex; flex-direction: column; gap: 20px; }
+  .num, .val, .range, .pill, .hero-ratio { font-variant-numeric: tabular-nums; }
+  header { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; }
+  h1 { font-size: 42px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.12; margin: 0; }
+  .sub { font-size: 18px; color: #52525B; margin-top: 10px; }
+  .legend { display: flex; flex-direction: column; gap: 8px; font-size: 16px; font-weight: 600; color: #18181B; padding-top: 6px; white-space: nowrap; }
+  .legend span { display: flex; align-items: center; gap: 10px; }
+  .legend i { width: 14px; height: 14px; border-radius: 3px; display: inline-block; }
+  .card { background: #FFFFFF; border: 1px solid #E4E4E7; border-radius: 14px; }
+  .kicker { font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #71717A; }
+  .hero { display: flex; align-items: center; padding: 26px 32px; }
+  .hero .left { width: 330px; flex: none; }
+  .hero-ratio { font-size: 76px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; color: #1D4ED8; margin: 10px 0 8px; }
+  .hero-ratio small { font-size: 28px; font-weight: 600; letter-spacing: 0; color: #09090B; margin-left: 6px; }
+  .hero .per { font-size: 17px; color: #52525B; }
+  .hero .divider { width: 1px; align-self: stretch; background: #E4E4E7; margin: 0 32px; }
+  .hero .right { flex: 1; }
+  .hero .pair { --h: 30px; }
+  .hero .val { font-size: 24px; }
+  .hero .range { font-size: 16px; }
+  .hero .examples { font-size: 16px; color: #52525B; margin-top: 14px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; flex: 1; }
+  .detail { padding: 22px 28px; display: flex; flex-direction: column; }
+  .detail .kicker { margin-bottom: 14px; }
+  .row { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+  .rule { height: 1px; background: #F1F1F3; margin: 10px 0; }
+  .rowhead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .title { font-size: 19px; font-weight: 600; }
+  .note { font-size: 15px; color: #71717A; margin-left: 10px; }
+  .pills { display: flex; align-items: center; gap: 10px; }
+  .pill { font-size: 17px; font-weight: 700; padding: 3px 12px; border-radius: 999px; background: #F4F4F5; border: 1px solid #E4E4E7; color: #3F3F46; }
+  .pill.major { background: #EFF6FF; border-color: #BFDBFE; color: #1D4ED8; }
+  .pillnote { font-size: 14px; color: #71717A; }
+  .pair { display: flex; flex-direction: column; gap: 7px; }
+  .line { display: flex; align-items: center; height: var(--h); }
+  .bar { height: 100%; border-radius: 4px; display: flex; overflow: hidden; flex: none; }
+  .bar i { height: 100%; display: flex; align-items: center; font-style: normal; }
+  .forma { background: #1D4ED8; }
+  .bun { background: #93C5FD; }
+  .blender { background: #D4D4D8; }
+  .lib { background: repeating-linear-gradient(45deg, #F4F4F5 0 4px, #D4D4D8 4px 5px); box-shadow: inset 0 0 0 1px #A1A1AA; border-radius: 0 4px 4px 0; }
+  .in { font-size: 13px; font-weight: 600; color: #18181B; padding-left: 8px; white-space: nowrap; }
+  .lib.in { color: #3F3F46; }
+  .val { font-size: 17px; font-weight: 700; margin-left: 12px; white-space: nowrap; }
+  .val.f { color: #1D4ED8; }
+  .val.b { color: #3F3F46; font-weight: 600; }
+  .range { font-size: 15px; color: #71717A; margin-left: 8px; white-space: nowrap; }
+  footer { display: flex; justify-content: space-between; font-size: 15px; color: #52525B; }
+  footer b { color: #09090B; font-weight: 600; }
+</style></head>
+<body><div class="page">
+  <header>
+    <div>
+      <h1>Forma vs Blender, on my device</h1>
+      <div class="sub">A 2015 laptop (Intel i5-6300U, 4 threads, no GPU) · same 10 scripted furniture pieces → watertight GLB · mean of 5 rounds</div>
+    </div>
+    <div class="legend"><span><i class="forma"></i>Forma 0.4.2 (WASM)</span><span><i class="blender"></i>Blender 5.3.0 (headless)</span></div>
+  </header>
+  <section class="card hero">
+    <div class="left">
+      <div class="kicker">Warm session · all 10 pieces → GLB</div>
+      <div class="hero-ratio">16×<small>faster here</small></div>
+      <div class="per">Per piece: 7–27×</div>
+    </div>
+    <div class="divider"></div>
+    <div class="right">
+      <div class="pair" style="--h:30px">
+    <div class="line"><div class="bar forma" style="width:44.42227505902621px"></div><span class="val f">104 ms</span><span class="range">97–119 ms</span></div>
+    <div class="line"><div class="bar blender" style="width:700px"></div><span class="val b">1,636 ms</span><span class="range">1,532–1,889 ms</span></div>
+  </div>
+      <div class="examples">e.g. sofa 18 vs 469 ms (27×) · TV unit 2.5 vs 47 ms (19×)</div>
+    </div>
+  </section>
+  <div class="grid">
+    <section class="card detail"><div class="kicker">Speed &amp; startup</div><div class="row">
+  <div class="rowhead"><div><span class="title">New process per piece</span><span class="note">CLI / agent calls</span></div>
+    <div class="pills"><span class="pill major">13×</span></div></div>
+  <div class="pair" style="--h:24px">
+    <div class="line"><div class="bar forma" style="width:31.183793767317912px"></div><span class="val f">1,391 ms</span><span class="range">1,333–1,533</span></div>
+    <div class="line"><div class="bar blender" style="width:420px"></div><span class="val b">18,737 ms</span><span class="range">17,777–21,354</span></div>
+  </div>
+</div><div class="rule"></div><div class="row">
+  <div class="rowhead"><div><span class="title">Empty process start</span><span class="note">no work</span></div>
+    <div class="pills"><span class="pill major">30×</span></div></div>
+  <div class="pair" style="--h:24px">
+    <div class="line"><div class="bar forma" style="width:13.975767205837544px"></div><span class="val f">42 ms</span><span class="range">40–46</span></div>
+    <div class="line"><div class="bar blender" style="width:420px"></div><span class="val b">1,263 ms</span><span class="range">1,230–1,344</span></div>
+  </div>
+</div><div class="rule"></div><div class="row">
+  <div class="rowhead"><div><span class="title">CPU time</span><span class="note">full set ×5</span></div>
+    <div class="pills"><span class="pill major">13×</span></div></div>
+  <div class="pair" style="--h:24px">
+    <div class="line"><div class="bar forma" style="width:31.126083995459705px"></div><span class="val f">1,224 ms</span></div>
+    <div class="line"><div class="bar blender" style="width:420px"></div><span class="val b">16,519 ms</span></div>
+  </div>
+</div></section>
+    <section class="card detail"><div class="kicker">Memory, disk &amp; code</div><div class="row">
+  <div class="rowhead"><div><span class="title">Peak memory</span><span class="note">warm session</span></div>
+    <div class="pills"><span class="pill ">3.3×</span></div></div>
+  <div class="pair" style="--h:24px">
+    <div class="line"><div class="bar forma" style="width:125.6458673736782px"></div><span class="val f">61 MB</span><span class="range">60–62</span></div>
+    <div class="line"><div class="bar blender" style="width:420px"></div><span class="val b">203 MB</span><span class="range">201–204</span></div>
+  </div>
+</div><div class="rule"></div><div class="row">
+  <div class="rowhead"><div><span class="title">Install size</span><span class="note">on disk</span></div>
+    <div class="pills"><span class="pill ">8.6×</span></div></div>
+  <div class="pair" style="--h:24px">
+    <div class="line"><div class="bar" style="width:48.56606136505948px"><i class="forma" style="width:3px"></i><i class="bun" style="flex:1"></i></div><span class="val f">111 MB</span><span class="range">0.8 Forma + 110 Bun</span></div>
+    <div class="line"><div class="bar blender" style="width:420px"></div><span class="val b">958 MB</span></div>
+  </div>
+</div><div class="rule"></div><div class="row">
+  <div class="rowhead"><div><span class="title">Source code</span><span class="note">≈tokens, 10 pieces</span></div>
+    <div class="pills"><span class="pillnote">1.0× without it</span><span class="pill ">2.2×</span></div></div>
+  <div class="pair" style="--h:24px">
+    <div class="line"><div class="bar forma" style="width:187.33695652173913px"></div><span class="val f">1,149</span></div>
+    <div class="line"><div class="bar" style="width:420px"><i class="blender in" style="width:194.18478260869566px">1,191 pieces</i><i class="lib in" style="flex:1">+1,385 helper lib</i></div><span class="val b">2,576</span></div>
+  </div>
+</div></section>
+  </div>
+  <footer>
+    <span>Personal benchmark on a small, simple test set, not Forma's official numbers. Forma's GLBs are ~1.8× larger. Min–max in grey.</span>
+    <b>github.com/YashM20/benchmarks</b>
+  </footer>
+</div></body></html>

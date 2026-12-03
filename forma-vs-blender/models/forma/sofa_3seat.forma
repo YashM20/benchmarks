@@ -1,0 +1,7 @@
+# Three-seat sofa 2200 w x 900 d x 800 h, back at +Y, seat 440 high.
+frame = box(2.2, 0.9, 0.3, z0=0.12) | bevel(vertical, 0.04, segs=3) | mat("boucle")
+back = box(2.2, 0.2, 0.68, z0=0.12, at=(0, 0.35, 0)) | bevel(sharp, 0.05, segs=3) | mat("boucle")
+arms = box(0.18, 0.9, 0.62, z0=0.12, at=[(-1.01, 0, 0), (1.01, 0, 0)]) | bevel(sharp, 0.05, segs=3) | mat("boucle")
+cushions = box(0.6, 0.66, 0.13, z0=0.415, at=[(-0.62, -0.1, 0), (0, -0.1, 0), (0.62, -0.1, 0)]) | bevel(all, 0.04, segs=3) | mat("boucle")
+feet = cyl(0.02, 0.122, segs=12, z0=0, at=[(-1.0,-0.36,0), (1.0,-0.36,0), (-1.0,0.36,0), (1.0,0.36,0)]) | mat("blackMetal", color=(0.05, 0.05, 0.05), metallic=0.8, roughness=0.4)
+sofa_3seat = frame | add(back) | add(arms) | add(cushions) | add(feet)

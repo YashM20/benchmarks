@@ -1,0 +1,4 @@
+# Floor planter, a 380 terracotta pot with a round bush, 900 high.
+pot = revolve([(0.0, 0.0), (0.14, 0.0), (0.19, 0.38), (0.0, 0.38)], segs=40) | mat("terracotta", color=(0.72, 0.38, 0.25), roughness=0.85)
+bush = sphere(0.3, segs=24) | scale(1, 1, 1.15) | align_z0(0.33) | subsurf(1) | mat("leaf", color=(0.2, 0.38, 0.18), roughness=0.9)
+planter = pot | add(bush)

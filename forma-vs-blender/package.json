@@ -1,0 +1,17 @@
+{
+  "name": "forma-vs-blender",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bench": "bun bench/run.ts",
+    "chart": "bun bench/chart.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "forma-3d": "0.4.2"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.9.0"
+  }
+}
